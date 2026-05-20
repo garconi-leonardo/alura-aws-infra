@@ -56,10 +56,5 @@
           <version>${junit.version}</version>
           <scope>test</scope>
         </dependency>
-        <dependency>
-            <groupId>software.amazon.awscdk</groupId>
-            <artifactId>aws-cdk-lib</artifactId>
-            <version>2.256.1</version>
-        </dependency>
     </dependencies>
 </project>
