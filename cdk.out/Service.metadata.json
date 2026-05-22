@@ -1,0 +1,1031 @@
+{
+  "/Service": [
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "vpc": "*"
+      }
+    }
+  ],
+  "/Service/Custom::VpcRestrictDefaultSGCustomResourceProvider": [
+    {
+      "type": "aws:cdk:is-custom-resource-handler-customResourceProvider",
+      "data": true
+    }
+  ],
+  "/Service/BootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "BootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:543 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:5434)"
+      ]
+    }
+  ],
+  "/Service/CheckBootstrapVersion": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CheckBootstrapVersion"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:543 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:5434)"
+      ]
+    }
+  ],
+  "/Service/AluraService/LB": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    }
+  ],
+  "/Service/AluraService/LoadBalancerDNS": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceLoadBalancerDNS2EC0D396"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Service/AluraService/ServiceURL": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceServiceURL6A8B7491"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211987)",
+        "...node internals..."
+      ]
+    }
+  ],
+  "/Service/AluraService/TaskDef": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    }
+  ],
+  "/Service/AluraService/Service": [
+    {
+      "type": "aws:cdk:warning",
+      "data": "minHealthyPercent has not been configured so the default value of 50% is used. The number of running tasks will decrease below the desired count during deployments etc. See https://github.com/aws/aws-cdk/issues/31705 [ack: @aws-cdk/aws-ecs:minHealthyPercent]",
+      "trace": [
+        "Annotations.addMessage (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:2399)",
+        "Annotations.addWarningV2 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\core\\lib\\annotations.js:1:1087)",
+        "new BaseService2 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ecs\\lib\\base\\base-service.js:1:14478)",
+        "new BaseService2 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\core\\lib\\no-box-stack-traces.js:1:345)",
+        "new FargateService2 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ecs\\lib\\fargate\\fargate-service.js:1:6805)",
+        "new FargateService2 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:855)",
+        "new ApplicationLoadBalancedFargateService2 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ecs-patterns\\lib\\fargate\\application-load-balanced-fargate-service.js:1:6392)",
+        "new ApplicationLoadBalancedFargateService2 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\core\\lib\\prop-injectable.js:1:855)",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211943)",
+        "Immediate._onImmediate (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211987)",
+        "process.processImmediate (node:internal/timers:478:21)"
+      ]
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYN926A5246"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211943)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "maxAzs": "*"
+      }
+    }
+  ],
+  "/Service/Custom::VpcRestrictDefaultSGCustomResourceProvider/Role": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomVpcRestrictDefaultSGCustomResourceProviderRole26592FE0"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/Custom::VpcRestrictDefaultSGCustomResourceProvider/Handler": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CustomVpcRestrictDefaultSGCustomResourceProviderHandlerDC833E5E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/CDKMetadata/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadata"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:543 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Service/CDKMetadata/Condition": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "CDKMetadataAvailable"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...App.synth in aws-cdk-lib...",
+        "C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:543 (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:5434)",
+        "Kernel._Kernel_ensureSync (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:69992)",
+        "Kernel.invoke (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:54294)"
+      ]
+    }
+  ],
+  "/Service/AluraService/LB/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceLBAB719DC8"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211943)"
+      ]
+    }
+  ],
+  "/Service/AluraService/LB/SecurityGroup": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "vpc": "*",
+        "description": "*",
+        "allowAllOutbound": false
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addIngressRule": [
+          {
+            "canInlineRule": true,
+            "connections": "*",
+            "uniqueId": "*"
+          },
+          {},
+          "*",
+          false
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addEgressRule": [
+          "*",
+          {},
+          "*",
+          true
+        ]
+      }
+    }
+  ],
+  "/Service/AluraService/LB/PublicListener": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": "*"
+    }
+  ],
+  "/Service/AluraService/TaskDef/TaskRole": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "assumedBy": {
+          "principalAccount": "*",
+          "assumeRoleAction": "*"
+        }
+      }
+    }
+  ],
+  "/Service/AluraService/TaskDef/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceTaskDef524442F2"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211943)"
+      ]
+    }
+  ],
+  "/Service/AluraService/TaskDef/ExecutionRole": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "assumedBy": {
+          "principalAccount": "*",
+          "assumeRoleAction": "*"
+        },
+        "roleName": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addToPrincipalPolicy": [
+          {}
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachInlinePolicy": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachInlinePolicy": [
+          "*"
+        ]
+      }
+    }
+  ],
+  "/Service/AluraService/Service/Service": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceD1536A49"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)",
+        "KernelHost.processRequest (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:212888)",
+        "KernelHost.run (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:211943)"
+      ]
+    }
+  ],
+  "/Service/AluraService/Service/SecurityGroup": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "vpc": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addIngressRule": [
+          "*",
+          {},
+          "*",
+          false
+        ]
+      }
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpc7788A521"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet1": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": true,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": true,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {}
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addNatGateway": [
+          "*"
+        ]
+      }
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet2": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": true,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": true,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {}
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addNatGateway": [
+          "*"
+        ]
+      }
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet1": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": false,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": false,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {}
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet2": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": false,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "availabilityZone": "*",
+        "vpcId": "*",
+        "cidrBlock": "*",
+        "mapPublicIpOnLaunch": false,
+        "ipv6CidrBlock": "*",
+        "assignIpv6AddressOnCreation": "*"
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {}
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/IGW": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcIGW9C2C2B8F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/VPCGW": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcVPCGW2447264E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/RestrictDefaultSecurityGroupCustomResource": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    }
+  ],
+  "/Service/AluraService/LB/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceLBSecurityGroup15174ABC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)"
+      ]
+    }
+  ],
+  "/Service/AluraService/LB/SecurityGroup/to ServiceAluraServiceSecurityGroupA64D418C:8080": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceLBSecurityGrouptoServiceAluraServiceSecurityGroupA64D418C80809B639564"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/AluraService/LB/PublicListener/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceLBPublicListener31342720"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/AluraService/TaskDef/TaskRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceTaskDefTaskRole0F12EEA5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)"
+      ]
+    }
+  ],
+  "/Service/AluraService/TaskDef/app_ola/LogGroup": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": {
+        "retention": "*"
+      }
+    }
+  ],
+  "/Service/AluraService/TaskDef/ExecutionRole/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceTaskDefExecutionRole2E02CA08"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/AluraService/TaskDef/ExecutionRole/DefaultPolicy": [
+    {
+      "type": "aws:cdk:analytics:construct",
+      "data": "*"
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachToRole": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "attachToRole": [
+          "*"
+        ]
+      }
+    },
+    {
+      "type": "aws:cdk:analytics:method",
+      "data": {
+        "addStatements": [
+          {}
+        ]
+      }
+    }
+  ],
+  "/Service/AluraService/Service/SecurityGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceSecurityGroupC03E32BF"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)",
+        "Kernel.create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:52004)"
+      ]
+    }
+  ],
+  "/Service/AluraService/Service/SecurityGroup/from ServiceAluraServiceLBSecurityGroup7D2B1567:8080": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceSecurityGroupfromServiceAluraServiceLBSecurityGroup7D2B156780803C46178F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet1/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet1Subnet3C273B99"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet1/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet1RouteTableA1FD6ACC"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet1/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet1RouteTableAssociation8B583A17"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet1/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet1DefaultRouteFF4E2178"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:197 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet1/EIP": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet1EIP8704DB2F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet1/NATGateway": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet1NATGateway5E3732C1"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet2/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet2Subnet95FF715A"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet2/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet2RouteTable263DEAA5"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet2/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet2RouteTableAssociation43E5803C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:257 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet2/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet2DefaultRouteB1375520"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:197 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet2/EIP": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet2EIPF0764873"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PublicSubnet2/NATGateway": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPublicSubnet2NATGateway4C855E00"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet1/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPrivateSubnet1Subnet075EFF4C"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:260 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet1/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPrivateSubnet1RouteTable4F1D2E36"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:260 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet1/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPrivateSubnet1RouteTableAssociation34B92275"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:260 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet1/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPrivateSubnet1DefaultRouteA5ADF694"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet2/Subnet": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPrivateSubnet2SubnetE4CEDF73"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:260 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet2/RouteTable": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPrivateSubnet2RouteTableDCE46591"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:260 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet2/RouteTableAssociation": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPrivateSubnet2RouteTableAssociation111C622F"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-kernel-kZa5H4\\node_modules\\aws-cdk-lib\\aws-ec2\\lib\\vpc.js:1:260 in aws-cdk-lib...",
+        "Array.forEach (:)",
+        "...aws-cdk-lib..."
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/PrivateSubnet2/DefaultRoute": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcPrivateSubnet2DefaultRoute20CE2D89"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/EcsDefaultClusterMnL3mNNYN/Vpc/RestrictDefaultSecurityGroupCustomResource/Default": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "EcsDefaultClusterMnL3mNNYNVpcRestrictDefaultSecurityGroupCustomResource93A9A76E"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/AluraService/LB/PublicListener/ECSGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceLBPublicListenerECSGroup827267C7"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...new ApplicationLoadBalancedFargateService2 in aws-cdk-lib...",
+        "Kernel._Kernel_create (C:\\Users\\55219\\AppData\\Local\\Temp\\jsii-java-runtime16971678232388820397\\lib\\program.js:1:61273)"
+      ]
+    }
+  ],
+  "/Service/AluraService/TaskDef/app_ola/LogGroup/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceTaskDefappolaLogGroup38E71EDE"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ],
+  "/Service/AluraService/TaskDef/ExecutionRole/DefaultPolicy/Resource": [
+    {
+      "type": "aws:cdk:logicalId",
+      "data": "AluraServiceTaskDefExecutionRoleDefaultPolicy30A8BA35"
+    },
+    {
+      "type": "aws:cdk:creationStack",
+      "data": [
+        "...aws-cdk-lib...",
+        "(no user code in 10 frames, use --stack-trace-limit to capture more)"
+      ]
+    }
+  ]
+}
