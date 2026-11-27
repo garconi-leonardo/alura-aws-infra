@@ -1,18 +1,31 @@
-# Welcome to your CDK Java project!
+# AluraFood - Infraestrutura AWS com CDK
 
-This is a blank project for CDK development with Java.
+Infraestrutura como código, em Java com AWS CDK, para publicar o microsserviço de pedidos do AluraFood no **Amazon ECS com Fargate**, usando um banco **MySQL no RDS**.
 
-The `cdk.json` file tells the CDK Toolkit how to execute your app.
+## Recursos criados
 
-It is a [Maven](https://maven.apache.org/) based project, so you can open this project with any Maven compatible Java IDE to build and run tests.
+| Stack | Recursos |
+|---|---|
+| `Vpc` | VPC em até 3 zonas de disponibilidade, com sub-redes públicas e privadas |
+| `Cluster` | Cluster ECS `cluster-alura-food` |
+| `Rds` | MySQL 8 (db.t3.micro) em sub-rede privada, com credenciais geradas no Secrets Manager e acesso restrito à VPC |
+| `Service` | Serviço Fargate com Application Load Balancer público, logs no CloudWatch, circuit breaker com rollback e auto scaling por CPU (70%) e memória (65%), de 1 a 3 tarefas |
 
-## Useful commands
+A senha do banco não passa por parâmetro nem por output: o ECS lê usuário e senha direto do Secrets Manager e injeta no container como `SPRING_DATASOURCE_USERNAME` e `SPRING_DATASOURCE_PASSWORD`.
 
- * `mvn package`     compile and run tests
- * `cdk ls`          list all stacks in the app
- * `cdk synth`       emits the synthesized CloudFormation template
- * `cdk deploy`      deploy this stack to your default AWS account/region
- * `cdk diff`        compare deployed stack with current state
- * `cdk docs`        open CDK documentation
+## Pré-requisitos
 
-Enjoy!
+- Java 17+ e Maven
+- AWS CLI configurada com uma conta e região
+- AWS CDK CLI (`npm install -g aws-cdk`) e `cdk bootstrap` executado na conta
+
+## Comandos
+
+```bash
+mvn test        # testes das stacks
+cdk synth       # gera os templates do CloudFormation
+cdk deploy --all
+cdk destroy --all
+```
+
+A imagem publicada é `leonardogarconi/pedidos-ms`, gerada a partir do módulo `pedidos` do repositório [alurafood](https://github.com/garconi-leonardo/alurafood).

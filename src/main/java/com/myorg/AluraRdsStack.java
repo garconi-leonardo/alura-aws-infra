@@ -1,16 +1,31 @@
 package com.myorg;
 
-import software.amazon.awscdk.*;
-import software.amazon.awscdk.services.ec2.*;
+import software.amazon.awscdk.CfnOutput;
+import software.amazon.awscdk.RemovalPolicy;
+import software.amazon.awscdk.Stack;
+import software.amazon.awscdk.StackProps;
+import software.amazon.awscdk.services.ec2.InstanceClass;
+import software.amazon.awscdk.services.ec2.InstanceSize;
 import software.amazon.awscdk.services.ec2.InstanceType;
-import software.amazon.awscdk.services.rds.*;
+import software.amazon.awscdk.services.ec2.Peer;
+import software.amazon.awscdk.services.ec2.Port;
+import software.amazon.awscdk.services.ec2.SecurityGroup;
+import software.amazon.awscdk.services.ec2.SubnetSelection;
+import software.amazon.awscdk.services.ec2.SubnetType;
+import software.amazon.awscdk.services.ec2.Vpc;
+import software.amazon.awscdk.services.rds.Credentials;
+import software.amazon.awscdk.services.rds.DatabaseInstance;
+import software.amazon.awscdk.services.rds.DatabaseInstanceEngine;
+import software.amazon.awscdk.services.rds.MySqlInstanceEngineProps;
+import software.amazon.awscdk.services.rds.MysqlEngineVersion;
 import software.constructs.Construct;
 
-import java.util.Collections;
-// import software.amazon.awscdk.Duration;
-// import software.amazon.awscdk.services.sqs.Queue;
+import java.util.List;
 
 public class AluraRdsStack extends Stack {
+
+    private final DatabaseInstance database;
+
     public AluraRdsStack(final Construct scope, final String id, final Vpc vpc) {
         this(scope, id, null, vpc);
     }
@@ -18,42 +33,36 @@ public class AluraRdsStack extends Stack {
     public AluraRdsStack(final Construct scope, final String id, final StackProps props, final Vpc vpc) {
         super(scope, id, props);
 
-        CfnParameter senha = CfnParameter.Builder.create(this, "senha")
-                .type("String")
-                .description("Senha do database pedidos-ms")
+        SecurityGroup securityGroup = SecurityGroup.Builder.create(this, "PedidosDbSecurityGroup")
+                .vpc(vpc)
+                .description("Acesso ao MySQL do pedidos-ms a partir da VPC")
+                .allowAllOutbound(true)
                 .build();
+        securityGroup.addIngressRule(Peer.ipv4(vpc.getVpcCidrBlock()), Port.tcp(3306), "MySQL dentro da VPC");
 
-        ISecurityGroup iSecurityGroup = SecurityGroup.fromSecurityGroupId( this, id, vpc.getVpcDefaultSecurityGroup());
-        iSecurityGroup.addIngressRule(Peer.anyIpv4(), Port.tcp(3306));
-
-        DatabaseInstance database = DatabaseInstance.Builder
-                .create(this, "Rds-pedidos")
+        this.database = DatabaseInstance.Builder.create(this, "Rds-pedidos")
                 .instanceIdentifier("alura-aws-pedido-db")
                 .engine(DatabaseInstanceEngine.mysql(MySqlInstanceEngineProps.builder()
                         .version(MysqlEngineVersion.VER_8_0)
                         .build()))
                 .vpc(vpc)
-                .credentials(Credentials.fromUsername( "admin",
-                CredentialsFromUsernameOptions.builder()
-                        .password(SecretValue.unsafePlainText(senha.getValueAsString()))
-                        .build()))
-                .instanceType(InstanceType.of(InstanceClass.BURSTABLE2, InstanceSize.MICRO))
+                .vpcSubnets(SubnetSelection.builder().subnetType(SubnetType.PRIVATE_WITH_EGRESS).build())
+                .securityGroups(List.of(securityGroup))
+                .credentials(Credentials.fromGeneratedSecret("admin"))
+                .instanceType(InstanceType.of(InstanceClass.BURSTABLE3, InstanceSize.MICRO))
                 .multiAz(false)
                 .allocatedStorage(10)
-                .securityGroups(Collections.singletonList(iSecurityGroup))
-                .vpcSubnets(SubnetSelection.builder()
-                        .subnets(vpc.getPrivateSubnets())
-                        .build())
+                .removalPolicy(RemovalPolicy.DESTROY)
+                .deletionProtection(false)
                 .build();
 
         CfnOutput.Builder.create(this, "pedidos-db-endpoint")
                 .exportName("pedidos-db-endpoint")
                 .value(database.getDbInstanceEndpointAddress())
                 .build();
+    }
 
-        CfnOutput.Builder.create(this, "pedidos-db-senha")
-                .exportName("pedidos-db-senha")
-                .value(senha.getValueAsString())
-                .build();
+    public DatabaseInstance getDatabase() {
+        return database;
     }
 }
